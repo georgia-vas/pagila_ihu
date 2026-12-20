@@ -24,7 +24,7 @@ The dashboard includes four interactive visualizations covering revenue trends, 
 The following visualizations were created in Metabase Open Source using the BigQuery reporting tables.
 
 1. [Revenue Trend by Reporting Period](metabase_screenshots/01_revenue_trend.png)
-2. [Average Revenue by Weekday](metabase_screenshots/02_avg_revenue_weekday.png)
+2. [Average Revenue per Weekday](metabase_screenshots/02_avg_revenue_weekday.png)
 3. [Top 5 Customers by Revenue](metabase_screenshots/03_top5_customers.png)
 4. [Unique Customers per Month](metabase_screenshots/04_unique_customers.png)
 
