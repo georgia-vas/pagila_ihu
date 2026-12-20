@@ -1,0 +1,21 @@
+Capstone Project – Answers to the Four Questions
+
+1. What is the percentage difference in revenue between May 2022 and June 2022?
+Revenue was 11,308.34 in May 2022 and 10,910.47 in June 2022. 
+The percentage change is ((10,910.47 - 11,308.34) / 11,308.34) * 100 = -3.52%. 
+Revenue therefore decreased by 3.52%, from May to June 2022.
+
+2. Which weekday has the highest average revenue?
+Tuesday has the highest average daily revenue, approximately 19.46, based on the daily records in rep_revenue_per_period (Reporting Period = Day).
+
+3. Which are the top five customers by revenue for June 2022?
+Using rep_revenue_per_customer_and_period (Reporting Period = Month; Reporting Date = June 2022), the top five customers are:
+1) Customer 569 – Dave Gardiner: 58.88
+2) Customer 200 – Jeanne Lawson: 56.91
+3) Customer 204 – Rosemary Schmidt: 55.89
+4) Customer 80 – Marilyn Ross: 51.91
+5) Customer 178 – Marion Snyder: 50.91
+
+4. Which month has the most unique customers?
+May 2022 has the highest number of unique customers, with 595 distinct customers generating positive revenue. 
+This is calculated using monthly records from rep_revenue_per_customer_and_period, filtering Total Revenue > 0 and counting distinct Customer IDs.
